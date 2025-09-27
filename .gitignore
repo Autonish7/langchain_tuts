@@ -1,0 +1,14 @@
+# env files
+*.env
+
+# Applications
+*.pdf
+*.exe
+
+# Compiled Python bytecode
+*.py[cod]
+
+# Log files
+*.log
+
+venv/*
